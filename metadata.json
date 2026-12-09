@@ -1,0 +1,6 @@
+{
+  "name": "DAYBREAK SOCIAL",
+  "description": "A contemporary all-day café and brunch brand built around bright mornings, signature drinks, specialty coffee education, and easy social connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

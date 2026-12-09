@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/our-story</loc><priority>0.8</priority></url>
+  <url><loc>/menu</loc><priority>0.9</priority></url>
+  <url><loc>/our-coffee</loc><priority>0.8</priority></url>
+  <url><loc>/cafe-experience</loc><priority>0.8</priority></url>
+  <url><loc>/coffee-lovers-corner</loc><priority>0.7</priority></url>
+  <url><loc>/journal</loc><priority>0.9</priority></url>
+  <url><loc>/contact</loc><priority>0.7</priority></url>
+  <url><loc>/journal/art-of-specialty-coffee</loc><priority>0.8</priority></url>
+  <url><loc>/journal/from-farm-to-cup</loc><priority>0.8</priority></url>
+  <url><loc>/journal/espresso-vs-americano-vs-cappuccino</loc><priority>0.8</priority></url>
+  <url><loc>/journal/why-coffee-and-conversations-just-go-together</loc><priority>0.8</priority></url>
+  <url><loc>/journal/beginners-guide-to-coffee-flavours</loc><priority>0.8</priority></url>
+  <url><loc>/journal/7-coffee-drinks-every-coffee-lover-should-try</loc><priority>0.8</priority></url>
+  <url><loc>/journal/perfect-coffee-pairing-guide</loc><priority>0.8</priority></url>
+  <url><loc>/journal/hot-coffee-or-iced-coffee-personality-test</loc><priority>0.8</priority></url>
+  <url><loc>/journal/why-specialty-coffee-shops-are-more-than-cafes</loc><priority>0.8</priority></url>
+  <url><loc>/journal/how-to-make-better-coffee-at-home</loc><priority>0.8</priority></url>
+</urlset>
